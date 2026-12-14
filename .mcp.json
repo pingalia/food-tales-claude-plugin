@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "food-tales": {
+      "type": "http",
+      "url": "https://mcp.foodtales.ai/mcp"
+    }
+  }
+}

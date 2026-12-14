@@ -1,0 +1,27 @@
+{
+  "name": "food-tales",
+  "displayName": "Food Tales",
+  "version": "1.0.0",
+  "description": "Food Tales in Claude: search a curated catalog of dishes from cuisines around the world, check diets and allergens, plan meals with grocery lists, see your own Food Tales credits and billing, and send support tickets to the Food Tales team.",
+  "author": {
+    "name": "Food Tales LLC",
+    "email": "support@foodtalesllc.com",
+    "url": "https://foodtales.ai"
+  },
+  "homepage": "https://foodtales.ai",
+  "license": "MIT",
+  "keywords": [
+    "food",
+    "recipes",
+    "nutrition",
+    "allergens",
+    "meal-planning",
+    "cuisine",
+    "support"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://foodtales.ai/docs/mcp",
+  "supportUrl": "https://foodtales.ai/support",
+  "privacyPolicyUrl": "https://foodtales.ai/privacy",
+  "termsOfServiceUrl": "https://foodtales.ai/terms"
+}
