@@ -20,7 +20,7 @@
     "cuisine",
     "support"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://foodtales.ai/docs/mcp",
   "supportUrl": "https://foodtales.ai/support",
   "privacyPolicyUrl": "https://foodtales.ai/privacy",
